@@ -3,7 +3,7 @@ import { PortfolioBundle } from '../types/portfolio';
 export const DEFAULT_PORTFOLIO: PortfolioBundle = {
   profile: {
     id: 'default-profile',
-    full_name: 'Raka Pratama',
+    full_name: 'Ibnu Sabilul Rosad',
     headline: 'Architecting resilient distributed systems & crisp full-stack web products.',
     summary:
       'Software engineer with 6+ years of production experience designing high-throughput APIs, real-time web applications, and cloud-native infrastructure. Focused on clean architecture, low-latency reliability, and maintainable TypeScript & Go codebases.',
